@@ -1,0 +1,41 @@
+name = input("enter your name:")
+roll_no = int(input("enter your roll no:"))
+course = input("enter your course:")
+university = input("enter your university name:")
+city = input("enter your city name:")
+age = int(input("enter your age:"))
+hobby = input("enter your hobby:")
+print("-"*40)
+print("         STUDENT PROFILE SYSTEM         ")
+print("-"*40)
+
+print(f"name:      {name}")
+print(f"roll no:      {roll_no}")
+print(f"course:      {course}")
+print(f"university:     {university}")
+print(f"city:      {city}")
+print(f"age:      {age}")
+print(f"hobby:     {hobby}")
+
+print("-"*40)
+print("Welcome to python programming!")
+
+save=input("Do you want to save your profile? (yes/no):").lower()
+
+if save == "yes":
+    with open("student_profline.txt","w")as file:
+        file.write("-"*40)
+        file.write("         STUDENT PROFILE SYSTEM         ")
+        file.write("-"*40)
+        file.write(f"name:      {name}")
+        file.write(f"roll no:      {roll_no}")
+        file.write(f"course:      {course}")
+        file.write(f"university:     {university}")
+        file.write(f"city:      {city}")
+        file.write(f"age:      {age}")
+        file.write(f"hobby:     {hobby}")
+        file.write("-"*40)
+        file.write("Welcome to my python programe!")
+    print("✅student profile saved succesfully")
+else:
+    print("❌student profile not saved")
